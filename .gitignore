@@ -1,0 +1,29 @@
+# Checkpoints & training outputs
+outputs/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+wandb/
+
+# Logs, results, local analysis
+*.log
+*.out
+results/
+results-recovery/
+*.xlsx
+*.csv
+*.npy
+*.npz
+
+# Python / notebooks
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+
+# Env, secrets, OS
+.env
+*.key
+.DS_Store
