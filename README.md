@@ -14,9 +14,10 @@ scripts/            example launch scripts (scripts/finetune/<dataset>.sh)
 ```
 
 ## Checkpoints
-Download the pretrained encoder and place it at
+Download the pretrained weights from https://huggingface.co/asdf5tsd2/NERVE-base and place the encoder at
 `outputs/pretrain_checkpoints/eegmodel/base/encoder_ckpt_best.pth`
-(`TODO: add Hugging Face link`). Run every command from the repository root.
+(the tokenizer `quantizer/vq_ckpt_best.pth` is only needed to re-run stage-2 pretraining; it goes to
+`outputs/pretrain_checkpoints/quantizer/`). Run every command from the repository root.
 
 ## Evaluating on a new dataset
 
