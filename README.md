@@ -1,6 +1,6 @@
-# NERVE
+# NERVE: Noise- and Variability-Robust EEG Foundation Model with Latent Spatial Routing
 
-Code for NERVE (EEG foundation model). Pretrained weights are hosted separately (see *Checkpoints*).
+Official code for NERVE: a noise- and variability-robust EEG foundation model with latent spatial routing. Pretrained weights are hosted separately (see *Checkpoints*).
 
 ## Layout
 ```
@@ -14,7 +14,7 @@ scripts/            example launch scripts (scripts/finetune/<dataset>.sh)
 ```
 
 ## Checkpoints
-Download the pretrained weights from https://huggingface.co/asdf5tsd2/NERVE-base and place the encoder at
+Download the pretrained weights from https://huggingface.co/hwseo95/NERVE-base and place the encoder at
 `outputs/pretrain_checkpoints/eegmodel/base/encoder_ckpt_best.pth`
 (the tokenizer `quantizer/vq_ckpt_best.pth` is only needed to re-run stage-2 pretraining; it goes to
 `outputs/pretrain_checkpoints/quantizer/`). Run every command from the repository root.
